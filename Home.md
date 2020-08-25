@@ -25,5 +25,6 @@ this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video f
 some examples:
 
 ![Arcade Carousel Theme List](https://github.com/AndreaMav/es-theme-arcade-crt2020/blob/master/preview.JPG?raw=true)
+![Coleco Vision Carousel Theme List](https://github.com/AndreaMav/es-theme-arcade-crt2020/blob/master/colecovisione%20preview.JPG?raw=true)
 ![Atari 2600 Internal Theme](https://github.com/AndreaMav/es-theme-arcade-crt2020/blob/master/atari%202600.JPG?raw=true)
 ![Commodore 64 Internal Theme](https://github.com/AndreaMav/es-theme-arcade-crt2020/blob/master/commodore%2064.JPG?raw=true)
