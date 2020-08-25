@@ -21,3 +21,7 @@ this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video f
 
 ## First Preview
 **MAIN PAGE** and **Some Internal Theme Dedicated**
+
+some examples:
+
+![Atari 2600 Internal Theme](https://github.com/AndreaMav/es-theme-arcade-crt2020/blob/master/atari%202600.JPG?raw=true)
