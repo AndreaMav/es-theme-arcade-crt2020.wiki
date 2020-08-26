@@ -6,7 +6,7 @@ this theme is dedicated to use with old style, Monitor CRT 15 khz and HDMI TV ( 
 # SPECIAL ADDITION : 
 double Video support 👍 
 1- 320x240p Monitor CRT... and 
-2- Modern TV with HDMI support
+2- Modern TV with HDMI support with HD images
 
 **es-theme-arcade-crt2020**
 
