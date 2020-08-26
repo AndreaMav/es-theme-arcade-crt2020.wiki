@@ -1,7 +1,7 @@
 **Welcome to the es-theme-arcade-crt wiki!**
 (SOON AVAILABLE IN RETROPIE THEME LIST)
 
-this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video format)
+this theme is dedicated to use with old style, Monitor CRT 15 khz and HDMI TV ( 4x3 video format and 16:9)
 
 # SPECIAL ADDITION : 
 double Video support 👍 
