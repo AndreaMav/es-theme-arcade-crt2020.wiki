@@ -3,7 +3,7 @@
 
 this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video format)
 
-# SPECIAL ADDITION : double support >> 320x240p Monitor CRT and Modern TV with HDMI support
+# SPECIAL ADDITION : double Video support >> 320x240p Monitor CRT and Modern TV with HDMI support
 
 **es-theme-arcade-crt2020**
 
